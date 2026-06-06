@@ -14,4 +14,4 @@ Este projeto reune as ferramentas e visualizações para acompanhar indicadores 
 
 ## Contribuindo
 
-Contribuições são bem vindas! Abra uma issue ou envie um pull request.
+Contribuições são bem-vindas! Abra uma issue ou envie um pull request.
